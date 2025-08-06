@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+data/docs/*
+data/vector_db/
+*.log
+.idea/
+data
+
+

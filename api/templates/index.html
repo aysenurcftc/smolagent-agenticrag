@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<form method="post" action="/" class="question-form" onsubmit="showLoading()">
+    <div class="form-group">
+        <input type="text"
+               name="question"
+               placeholder="Type your question"
+               required
+               {% if not system_ready %}disabled{% endif %}>
+    </div>
+    <div class="form-group">
+        <button type="submit"
+                class="submit-btn"
+                {% if not system_ready %}disabled{% endif %}>
+            Submit Question
+        </button>
+    </div>
+</form>
+
+<div class="loading" id="loading">
+    ⏳ Processing your question, please wait...
+</div>
+
+{% if response %}
+<div class="response">
+    <h4>💡 Answer:</h4>
+    <div class="response-content">{{ response|safe }}</div>
+</div>
+{% endif %}
+
+{% if error %}
+<div class="error-message">
+    <strong>Error:</strong> {{ error }}
+</div>
+{% endif %}
+{% endblock %}

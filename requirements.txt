@@ -1,0 +1,13 @@
+smolagents
+langchain
+langchain-community
+sentence-transformers
+python-dotenv
+rank-bm25
+PyPDF2
+pymupdf
+chromadb
+tqdm
+faiss-cpu
+pypdf
+flask
